@@ -1,8 +1,8 @@
 # Task05：设计记忆，连接文件数据
 
-导出日期：2026-11-28（北京时间）
+导出日期：2026-11-30（北京时间）
 
-[P3 学习笔记](#p3--agent-记忆系统设计) · [I4 学习笔记](#i4--file-sql-for-ai-agent) · [参考来源](#参考来源)
+[P3 学习笔记](#p3--agent-记忆系统设计) · [I4 学习笔记](#i4--file-sql-for-ai-agent) · [PowerContext 实操](#powercontext-实操) · [File SQL 实操](#file-sql-实操) · [参考来源](#参考来源)
 
 ## P3 · Agent 记忆系统设计
 
@@ -183,6 +183,46 @@ Agent 的记忆分为短期记忆和长期记忆，长期记忆又细分为三�
    - 这个没有考虑过，我只有让 Agent 运行时后台打印日志，写明调用的工具和执行的过程应该都是能看的差不多，但是 AI 的记忆没做过。因为都是个人使用开发。  
 
    如果涉及多 Agent 或者多 AI 工具，记忆其实我的思路是参考 DS 最近推出的 superAgent，由一个主 Agent 管理任务派发，workAgent 只需要执行被注入的记忆就行，最后反馈回主 Agent，具体工作记忆不共享，工作进度和流程情况与主 Agent 共享。
+
+## PowerContext 实操
+
+学习日期：2026-11-30
+
+### 启动Server(终端 A)
+
+![启动Server(终端 A)](images/log-af4732aa-ba92-4751-b9ae-16f4ebbd5796-1.jpg)
+
+### 客户端日检(终端B)
+
+![客户端日检(终端B)](images/log-30a87ec2-6f84-4807-af95-96b9cf662764-1.jpg)
+
+### 创建 Scope
+
+![创建 Scope](images/log-097fe696-95b9-4105-a1d5-e851d432b7b0-1.png)
+
+### 装Codex插件
+
+![装Codex插件](images/log-f3448f86-4439-4a27-9b6c-0b0f4db337c3-1.jpg)
+
+### 记忆验证
+
+![记忆验证](images/log-763f97d9-cd67-4791-9930-9ab62baf9ef2-1.jpg)
+
+保存后同词检索返回 1 条。停用后返回 0 条，审计列表显示 `inactive`，停用前的引用仍能读回原文。
+
+停用前检索返回的完整 citation
+
+```json
+{
+  "memory_ref": {
+    "family": "memory",
+    "artifact_id": "memory",
+    "revision": 1
+  },
+  "entry_id": "mem_ent_67222f9754bf43fab9cc9f364ed500f6",
+  "entry_version_id": "mem_ver_6675fc7886e843438fadbdb326e216d8"
+}
+```
 
 ## I4 · File SQL for AI Agent
 
@@ -452,6 +492,34 @@ Reader 与引擎的边界的判断就是看这件事需不需要知道业务语�
 
 5. 如何设计一个既方便 Agent 使用、又不能越过 secure_file_priv 的文件发现工具？
    目前想到的就是类似于只给相对路径，或者只读工作区经过审核放入的
+
+### File SQL 实操
+
+学习日期：2026-11-30
+
+#### File SQL
+
+![File SQL](images/log-cdc2f7b1-4220-4845-8f7f-7f50857b4c28-1.jpg)
+
+#### 发现文件
+
+![发现文件](images/log-82487c25-ce41-48b3-918c-13b79cd6f15b-1.jpg)
+
+#### 理解 Schema
+
+![理解 Schema](images/log-2040d27b-17ef-44f7-a473-fc58104386ac-1.jpg)
+
+#### 查询单个文件
+
+![查询单个文件](images/log-8b426ec5-ceaa-417a-aa0a-f543ab36638c-1.jpg)
+
+#### 连接不同格式
+
+![连接不同格式](images/log-d6e857da-cc86-446c-a1cc-eac16f021ced-1.jpg)
+
+#### 导出结果
+
+![导出结果](images/log-3853930c-0062-44f5-a283-28743dd5b3ee-1.jpg)
 
 ## 参考来源
 
