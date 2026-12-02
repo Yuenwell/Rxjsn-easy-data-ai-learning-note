@@ -13,7 +13,7 @@
 | Task03 | RAG 产品设计与向量检索 | [查看图文笔记](Task03/README.md) · [I2 课后行动](Task03/I2-action/README.md) |
 | Task04 | AI 应用数据层与 SQL × AI | [查看图文笔记](Task04/README.md) · [D2 课后行动](Task04/D2-action/README.md) · [I3 课后行动](Task04/I3-action/README.md) |
 | Task05 | 记忆系统设计与 File SQL | [查看图文笔记](Task05/README.md) |
-| Task06 | Agentic RAG 实战与 AI 列 | [D3 图文笔记](Task06/README.md#d3--agentic-rag-实战) · [I5 学习笔记](Task06/README.md#i5--ai-列) · [D3 评测报告](Task06/README.md#d3_5) |
+| Task06 | Agentic RAG 实战与 AI 列 | [查看图文笔记](Task06/README.md) · [D3 评测报告](Task06/README.md#d3_5) |
 | Task07 | Skill 知识管理与上下文工程 | 待整理 |
 | Task08 | Agent 记忆系统开发与 PowerContext | 待整理 |
 | Task09 | 综合案例、评测与课程总结 | 待整理 |
