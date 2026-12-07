@@ -15,7 +15,7 @@
 | Task05 | 记忆系统设计与 File SQL | [查看图文笔记](Task05/README.md) |
 | Task06 | Agentic RAG 实战与 AI 列 | [查看图文笔记](Task06/README.md) · [D3 评测报告](Task06/README.md#d3_5) |
 | Task07 | Skill 知识管理与上下文工程 | [查看图文笔记](Task07/README.md) |
-| Task08 | Agent 记忆系统开发与 PowerContext | 待整理 |
+| Task08 | Agent 记忆系统开发与 PowerContext | [查看图文笔记](Task08/README.md) |
 | Task09 | 综合案例、评测与课程总结 | 待整理 |
 
 > 任务主题按本期共学安排概括。“待整理”表示本仓库尚未发布对应笔记；后续随学习更新。
@@ -66,6 +66,9 @@
 │   └── reports/           # 离线评测、RAGAS 与检索基准
 ├── Task07/
 │   ├── README.md          # P4、I6 学习笔记与 PowerContext 实操
+│   └── images/
+├── Task08/
+│   ├── README.md          # D4、I7 学习笔记与实验
 │   └── images/
 └── tools/
     └── learning-dashboard/ # 可独立使用的开源学习看板
