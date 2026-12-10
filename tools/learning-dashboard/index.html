@@ -5,29 +5,32 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>学有所记 · Easy Data × AI 学习看板</title>
+  <link id="brand-icon" rel="icon" type="image/png" sizes="128x128" href="data:image/png;base64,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">
   <link rel="stylesheet" href="styles.css">
   <script defer src="data.js"></script>
   <script defer src="core.js"></script>
   <script defer src="images.js"></script>
+  <script defer src="vendor/katex.min.js"></script>
   <script defer src="markdown.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
   <aside class="sidebar">
-    <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true">学</span><span>学有所记<small>MY LEARNING SPACE</small></span></a>
-    <div class="cohort-label">2026 · 11 月示例课表</div>
+    <a class="brand" href="#overview"><img class="brand-mark" alt="" width="42" height="42"><span>学有所记<small>MY LEARNING SPACE</small></span></a>
+    <div class="cohort-label">2026 · 11 月共学</div>
     <nav aria-label="看板导航">
       <button class="nav-item active" data-view="overview" aria-current="page"><span aria-hidden="true">◫</span> 学习看板</button>
       <button class="nav-item" data-view="journal"><span aria-hidden="true">✎</span> 学习日志 <span class="nav-count" id="log-count">0</span></button>
       <button class="nav-item" data-view="about"><span aria-hidden="true">☷</span> 课表与说明</button>
     </nav>
     <div class="sidebar-course"><span class="eyebrow">正在学习</span><h2>Easy Data × AI</h2><p>理解原理，亲手实践。<br>每一次记录，都留下进步的线索。</p><a href="https://datawhalechina.github.io/easy-data-x-ai/course-intro.html" target="_blank" rel="noopener noreferrer">打开课程官网 <span aria-hidden="true">↗</span></a></div>
-    <div class="sidebar-bottom"><span class="tiny-dot"></span> 本地个人看板<p>记录你自己的课程进度。<br>数据仅保存在当前浏览器。</p></div>
+    <div class="sidebar-bottom"><span class="tiny-dot"></span> 本地个人看板<p>已提交的天线项目只作学习背景。<br>这里记录的是你的课程进度。</p></div>
   </aside>
   <div class="workspace">
-    <header class="topbar"><div><span class="breadcrumb">学习空间</span><span class="crumb-divider">/</span><span id="page-crumb">学习看板</span></div><div class="topbar-actions"><span id="save-state" role="status" aria-live="polite">进度保存在此浏览器</span><button class="button subtle" id="export-json">导出备份</button><button class="button subtle" id="import-json">导入备份</button></div></header>
+    <header class="topbar"><div><span class="breadcrumb">学习空间</span><span class="crumb-divider">/</span><span id="page-crumb">学习看板</span></div><div class="topbar-actions"><span id="save-state" role="status" aria-live="polite">进度保存在此浏览器</span><button class="button subtle" id="export-json">导出备份</button><button class="button subtle" id="import-json">导入笔记 / 备份</button></div></header>
     <main id="main-content">
       <div id="storage-warning" class="notice warning" hidden></div>
+      <div id="disk-notebook-help" class="notice" hidden><strong>本地笔记</strong><p id="disk-notebook-folder"></p><p id="disk-migration-tip" hidden>第一次使用时，可在旧看板点「导出备份」，再在这里导入 JSON，恢复原有进度与图文笔记。</p></div>
       <section id="overview-view" class="view">
         <div class="page-heading"><div><div class="eyebrow" id="today-label">北京时间</div><h1>我的学习进度<span class="title-dot">.</span></h1><p>把课程拆成小步，把理解留在笔记里。</p></div><button class="button primary" data-action="new-log">＋ 记录今天</button></div>
         <section class="hero" aria-label="当前任务与总进度">
@@ -36,17 +39,111 @@
         </section>
         <div class="quick-stats"><div><span class="stat-symbol" aria-hidden="true">◷</span><span>累计学习 <strong id="total-time">0 分钟</strong></span></div><div><span class="stat-symbol" aria-hidden="true">▤</span><span>学习记录 <strong id="journal-total">0 条</strong></span></div><div><span class="stat-symbol" aria-hidden="true">◉</span><span id="deadline-stat">正在读取课表</span></div><button class="text-button" data-view="about">查看课表说明 ↗</button></div>
         <section class="task-section"><div class="section-heading"><div><h2>这一期的学习路线 <span class="muted-count">9 个任务</span></h2><p>章节勾选记录学习，任务打卡单独确认。</p></div><div class="segmented" aria-label="筛选任务"><button class="selected" data-filter="all" aria-pressed="true">全部</button><button data-filter="unfinished" aria-pressed="false">未打卡</button><button data-filter="submitted" aria-pressed="false">已打卡</button></div></div><div id="task-grid" class="task-grid"></div><div id="empty-tasks" class="empty" hidden>这个分类下还没有任务。</div></section>
-        <section class="bottom-grid"><div class="paper-card"><div class="section-heading compact"><h2>最近的学习记录</h2><button class="text-button" data-view="journal">查看全部 →</button></div><div id="recent-logs"></div></div><div class="paper-card starting-point"><span class="eyebrow">从一条记录开始</span><h2>把今天的理解记下来</h2><p>选择任务，写下自己的收获和疑问，添加截图。完成后可以按任务导出图文笔记。</p><a href="README.md" target="_blank">查看工具使用说明 ↗</a><small>初始进度为空，示例课表可以自行调整。</small></div></section>
+        <section class="bottom-grid"><div class="paper-card"><div class="section-heading compact"><h2>最近的学习记录</h2><button class="text-button" data-view="journal">查看全部 →</button></div><div id="recent-logs"></div></div><div class="paper-card starting-point"><h2>开始记录</h2><p>打开任务查看课程章节，在学习日志中记录进展和截图。</p><button class="text-button" data-view="journal">进入学习日志 →</button></div></section>
       </section>
-      <section id="journal-view" class="view" hidden><div class="page-heading"><div><div class="eyebrow">LEARNING JOURNAL</div><h1>记录理解，也记录疑问<span class="title-dot">.</span></h1><p>留下今天学了什么、哪里卡住，以及下一步想试什么。</p></div><div class="inline-actions"><label class="export-label" for="export-task">导出范围<select id="export-task"><option value="all">全部记录</option></select></label><button class="button" id="export-picture-notes">导出图文笔记 ZIP</button><button class="button" id="export-markdown">导出学习记录</button><button class="button primary" data-action="new-log">＋ 写一条记录</button></div></div><div id="journal-list"></div></section>
-      <section id="about-view" class="view" hidden><div class="page-heading"><div><div class="eyebrow">ABOUT THIS TOOL</div><h1>使用说明与示例课表<span class="title-dot">.</span></h1><p>开源、离线可用的个人学习工具。</p></div></div><div class="about-grid"><article class="paper-card"><h2>示例课表</h2><p>内置 Easy Data × AI 的 2026 年 11 月共学示例：9 个任务、22 个辅助学习项。日期均为北京时间（UTC+8），截止时间可在任务详情调整。</p><p>任务标题是导航概括，不代表官方验收标准；实际要求以本人参加课程的通知为准。其他课程可修改 data.js 中的任务、章节和链接。</p><div id="schedule-table"></div></article><article class="paper-card"><h2>图文记录与导出</h2><p>每条日志支持自定义标题、关联任务、文字与截图。截图可选择文件或在日志窗口粘贴，保存后点击缩略图放大。</p><p>导出范围可选单个任务、全部或未关联记录。图文 ZIP 包含 README.md 和 images 文件夹，解压后保持相对位置即可阅读或发布。</p><p>参考来源由用户填写；普通文字换行会在导出时保留。</p></article><article class="paper-card"><h2>本地保存与备份</h2><p>没有账号、云同步、遥测或自动上传。进度与截图保存在当前浏览器的 localStorage。换浏览器、移动文件或清理缓存前，请先导出 JSON 备份。</p><p>截图会压缩，每条最多 6 张，总容量有限，原图请另存。浏览器提示保存失败时，先导出备份再关闭页面。</p><p>公开分享源码时，勿把自己的备份、导出笔记或私人截图一起上传。</p></article><article class="paper-card"><h2>来源与许可</h2><p>工具代码采用 MIT 许可证。代码由 AI 辅助开发和整理，使用者应自行验证是否适合自己的用途。</p><p>课程名称、章节标题和阅读链接用于示例导航；课程内容与其他第三方材料的版权和许可归各来源，不属于本工具的 MIT 授权范围。</p><a href="https://github.com/datawhalechina/easy-data-x-ai" target="_blank" rel="noopener noreferrer">课程来源 ↗</a>　<a href="README.md" target="_blank">完整说明 ↗</a></article></div></section>
+      <section id="journal-view" class="view" hidden><div class="page-heading"><div><div class="eyebrow">LEARNING JOURNAL</div><h1>记录理解，也记录疑问<span class="title-dot">.</span></h1><p>留下今天学了什么、哪里卡住，以及下一步想试什么。</p></div><div class="inline-actions"><label class="export-label" for="export-task">导出范围<select id="export-task"><option value="all">全部记录</option></select></label><button class="button" id="export-picture-notes">导出图文笔记 ZIP</button><button class="button" id="export-markdown">导出学习记录</button><button class="button primary" data-action="new-log">＋ 写一条记录</button></div></div>
+        <div class="journal-scope" id="journal-scope-label" hidden><label class="export-label" for="journal-scope">当前笔记<select id="journal-scope"></select></label><span class="subtle-help">切换时先备份本地笔记，再加载所选任务或章节。</span></div>
+        <div class="journal-search">
+          <form id="note-search-form" role="search">
+            <label for="note-search-query">搜索全部笔记<input id="note-search-query" type="search" maxlength="120" placeholder="标题或正文，例如 RRF" autocomplete="off"></label>
+            <button type="submit" class="button primary">搜索</button>
+            <button type="button" class="button" id="clear-note-search" hidden>清除</button>
+          </form>
+          <p id="note-search-status" class="subtle-help" role="status"></p>
+        </div>
+        <div id="journal-list"></div>
+        <div class="inline-actions note-search-pages" id="note-search-pages" hidden>
+          <button type="button" class="button" data-search-page="previous">上一页</button>
+          <span class="subtle-help" id="note-search-page-number"></span>
+          <button type="button" class="button" data-search-page="next">下一页</button>
+        </div>
+      </section>
+      <section id="about-view" class="view" hidden><div class="page-heading"><div><div class="eyebrow">COURSE NOTES</div><h1>课表与使用说明<span class="title-dot">.</span></h1><p>示例课表采用 Easy Data × AI 共学安排，课程以官网为准。</p></div></div><div class="about-grid"><article class="paper-card"><h2>本期时间安排</h2><p>按当前报名时间将年份记为 <strong>2026 年</strong>，全部截止时间使用<strong>北京时间（UTC+8）</strong>。11 月 16 日开始，图片中的最后一项截止于 12 月 12 日 03:00。</p><p>图片写“共 29 天”，但 9 个任务标注的时长合计为 26 天。看板保留这处差异，不推算额外任务；倒计时以每项具体截止时间为准。若课程通知变更，可在任务详情里调整截止时间。</p><div id="schedule-table"></div></article><article class="paper-card"><h2>有两处名称需要留意</h2><p><strong>Task 2 · D1：</strong>按官网章节编号学习 P1、D1、I1。D1 是“大模型 API 基础”，RAG 产品设计在 Task 3 的 P2。</p><p><strong>Task 9 · P5：</strong>图片写“Agent 场景识别”，官网 P5 为“综合案例与度量”。两者均保留，不将图片标题悄悄改写。</p><p><strong>Task 1：</strong>图片只写“环境准备与课前导读”。为方便记录，看板拆成环境、F0、F1、F2 四个学习项；这是本地学习清单，不代表新增的官方打卡要求。</p><a href="https://datawhalechina.github.io/easy-data-x-ai/course-intro.html" target="_blank" rel="noopener noreferrer">查看官网目录 ↗</a></article><article class="paper-card"><h2>进度怎样记录</h2><p>所有学习项从未完成开始。打开任务，可以勾选学习项、记录笔记、标注“已在课程平台打卡”。学完和打卡是两种独立记录。</p><p>点击“开始学习”会记录开始时间；完成全部学习项显示“已学完”。打卡状态由你自行确认，看板<strong>不会替你向课程平台提交任何内容</strong>。</p><p>学习日志可以记录日期、任务、分钟数和内容。任务笔记与日志互相独立，日志里的文字不会自动改变章节进度。</p></article><article class="paper-card"><h2>保存与备份</h2><p>通过 Python 启动 SQLite 模式后，笔记、截图和进度保存在本地数据目录。切换任务或章节时会备份当前记录。</p><p>直接打开离线 HTML 时，记录保存在当前浏览器。可以导出 JSON 迁入本地笔记目录，也可以导出图文 ZIP 阅读或导回编辑。</p><p>这里没有账号或云同步。网页离线可用，打开官方课程链接时需要联网。所有时间记录按北京时间显示。</p></article></div></section>
       <footer class="footer"><span>Easy Data × AI · 个人学习看板</span><span>保留好奇，也保留记录。</span></footer>
     </main>
   </div>
   <dialog id="task-dialog" aria-labelledby="task-dialog-title"><div id="task-dialog-content"></div></dialog>
-  <dialog id="log-dialog" aria-labelledby="log-dialog-title"><form id="log-form"><div class="dialog-header"><div><span class="eyebrow">学习日志</span><h2 id="log-dialog-title">记录一次学习</h2></div><button type="button" class="close-button" data-close="log-dialog" aria-label="关闭日志窗口">×</button></div><div class="dialog-body"><div class="form-row"><label>学习日期<input type="date" id="log-date" required></label><label>学习时长（分钟，可不填）<input type="number" id="log-minutes" min="1" max="1440" step="1" placeholder="例如 30"></label></div><label>关联任务<select id="log-task"></select></label><label>记录小标题（可选）<input type="text" id="log-title" maxlength="120" placeholder="例如：Git 环境配置 / 第一次 API 调用"></label><label>学到的内容 / 疑问 / 下一步<textarea id="log-content" rows="7" maxlength="10000" placeholder="今天我理解了……&#10;还不确定的是……&#10;下一步想试……" required></textarea></label><div class="image-attachments"><div class="section-heading compact"><strong>截图附件</strong><button type="button" class="button" id="add-log-images">＋ 添加截图</button></div><p id="image-capacity" class="subtle-help"></p><p class="subtle-help">PNG / JPG / WebP，每条最多 6 张，自动压缩。写完后点击“保存记录”。</p><div id="log-image-preview" class="log-gallery"></div></div><p id="log-error" class="form-error" role="alert"></p></div><div class="dialog-footer"><button type="button" class="button" data-close="log-dialog">取消</button><button type="submit" class="button primary">保存记录</button></div></form></dialog>
-  <input type="file" id="import-file" accept=".json,application/json" hidden>
+  <dialog id="log-dialog" aria-labelledby="log-dialog-title"><form id="log-form"><div class="dialog-header"><div><span class="eyebrow">学习日志</span><h2 id="log-dialog-title">记录一次学习</h2></div><button type="button" class="close-button" data-close="log-dialog" aria-label="关闭日志窗口">×</button></div><div class="dialog-body"><div class="form-row"><label>学习日期<input type="date" id="log-date" required></label><label>学习时长（分钟，可不填）<input type="number" id="log-minutes" min="1" max="1440" step="1" placeholder="例如 30"></label></div><label>关联任务<select id="log-task"></select></label><label>关联章节（可选）<select id="log-chapter"><option value="">不指定章节</option></select></label><label>记录小标题（可选）<input type="text" id="log-title" maxlength="120" placeholder="例如：Git 环境配置 / 第一次 API 调用"></label><div class="log-editor">
+          <label for="log-content">学到的内容 / 疑问 / 下一步</label>
+          <div class="log-format-actions">
+            <button type="button" class="button" id="bold-log-content" aria-keyshortcuts="Control+b Meta+b" title="选中文字后加粗（Ctrl+B）"><strong>加粗</strong></button>
+            <button type="button" class="button" data-log-block="table" aria-controls="log-table-options" aria-expanded="false">插入表格</button>
+            <button type="button" class="button" data-log-block="yes-no" aria-controls="log-yes-no-options" aria-expanded="false">插入是／否表格</button>
+            <button type="button" class="button" data-log-block="list" aria-controls="log-list-options" aria-expanded="false">插入列表</button>
+            <button type="button" class="button" data-log-block="code" aria-controls="log-code-options" aria-expanded="false">插入代码块</button>
+            <button type="button" class="button" data-log-block="math" aria-controls="log-math-options" aria-expanded="false">插入公式</button>
+            <button type="button" class="button" id="insert-log-images">插入截图</button>
+          </div>
+          <div class="log-format-options" id="log-table-options" hidden>
+            <label>行数（不含表头）<input type="number" id="log-table-rows" value="2" min="1" max="20" step="1" disabled></label>
+            <label>列数<input type="number" id="log-table-columns" value="3" min="1" max="10" step="1" disabled></label>
+            <button type="button" class="button" data-confirm-log-block="table">插入表格模板</button>
+          </div>
+          <div class="log-format-options" id="log-list-options" hidden>
+            <label>列表类型<select id="log-list-style" disabled><option value="unordered">无序列表</option><option value="ordered">有序列表</option></select></label>
+            <label>要点数<input type="number" id="log-list-count" value="2" min="1" max="30" step="1" disabled></label>
+            <button type="button" class="button" data-confirm-log-block="list">插入列表模板</button>
+          </div>
+          <div class="log-format-options" id="log-yes-no-options" hidden>
+            <label>项目数<input type="number" id="log-yes-no-count" value="3" min="1" max="20" step="1" disabled></label>
+            <button type="button" class="button" data-confirm-log-block="yes-no">插入是／否表格模板</button>
+          </div>
+          <div class="log-format-options" id="log-code-options" hidden>
+            <label>代码语言<select id="log-code-language" disabled>
+              <option value="">纯文本</option>
+              <option value="python">Python</option>
+              <option value="matlab">MATLAB</option>
+              <option value="bash">Bash</option>
+              <option value="powershell">PowerShell</option>
+              <option value="sql">SQL</option>
+              <option value="javascript">JavaScript</option>
+              <option value="json">JSON</option>
+              <option value="c">C</option>
+              <option value="cpp">C++</option>
+            </select></label>
+            <button type="button" class="button" data-confirm-log-block="code">插入代码</button>
+          </div>
+          <div class="log-format-options" id="log-math-options" hidden>
+            <label>公式位置<select id="log-math-mode" disabled>
+              <option value="display">居中公式</option>
+              <option value="inline">行内公式</option>
+            </select></label>
+            <label class="log-math-source">LaTeX<textarea id="log-math-input" rows="2" maxlength="4000" placeholder="\frac{a}{b}" disabled></textarea></label>
+            <button type="button" class="button" data-confirm-log-block="math">加入笔记</button>
+            <details id="log-math-reference" class="formula-reference">
+              <summary class="button">公式速查</summary>
+              <div class="formula-reference-scroll" tabindex="0" role="region" aria-label="LaTeX 公式示例">
+                <table>
+                  <thead><tr><th scope="col">想写</th><th scope="col">LaTeX 写法</th><th scope="col">效果</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">分式</th><td><code>\frac{a}{b}</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">下标</th><td><code>x_{i+1}</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">上标或平方</th><td><code>x^2</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">根号</th><td><code>\sqrt{x}</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">带上下限的求和</th><td><code>\sum_{i=1}^{n}</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">推出／因此</th><td><code>\Rightarrow</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">属于</th><td><code>\in</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">约等于</th><td><code>\approx</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">小于或等于</th><td><code>\leq</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">希腊字母</th><td><code>\alpha,\beta,\lambda,\theta</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">自适应圆括号</th><td><code>\left(x+1\right)</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">粗体向量</th><td><code>\mathbf{x}</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">点积符号</th><td><code>\cdot</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">范数双竖线</th><td><code>\lVert x\rVert</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">余弦函数名</th><td><code>\cos</code></td><td class="formula-reference-result"></td></tr>
+                    <tr><th scope="row">函数名用正体</th><td><code>\mathrm{RRF}</code></td><td class="formula-reference-result"></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+            <div id="log-math-preview" class="formula-preview" aria-label="公式预览" hidden></div>
+          </div>
+          <textarea id="log-content" rows="7" maxlength="10000" placeholder="今天我理解了……&#10;还不确定的是……&#10;下一步想试……" required></textarea>
+          <section id="log-choice-tables" aria-label="是／否表格预览" hidden></section>
+        </div><div class="image-attachments"><div class="section-heading compact"><strong>截图附件</strong><button type="button" class="button" id="add-log-images">＋ 添加截图</button></div><p id="image-capacity" class="subtle-help"></p><p class="subtle-help">PNG / JPG / WebP，每条最多 6 张，自动压缩。写完后点击“保存记录”。</p><div id="log-image-preview" class="log-gallery"></div></div><p id="log-error" class="form-error" role="alert"></p></div><div class="dialog-footer"><button type="button" class="button" data-close="log-dialog">取消</button><button type="submit" class="button primary">保存记录</button></div></form></dialog>
+  <input type="file" id="import-file" accept=".json,.zip,application/json,application/zip" hidden>
   <input type="file" id="log-image-files" accept="image/png,image/jpeg,image/webp" multiple hidden>
+  <input type="file" id="inline-log-image-files" accept="image/png,image/jpeg,image/webp" multiple hidden>
   <dialog id="image-dialog" aria-label="截图预览"><div class="dialog-header"><h2 id="image-title">截图预览</h2><button type="button" class="close-button" data-close="image-dialog" aria-label="关闭截图预览">×</button></div><div class="image-full"><img id="image-full" alt="学习截图"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <noscript><p class="notice warning">请在浏览器中启用 JavaScript，才能查看和保存学习进度。</p></noscript>

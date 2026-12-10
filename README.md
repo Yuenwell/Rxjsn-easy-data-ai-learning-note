@@ -35,7 +35,7 @@
 
 [**学有所记 · 学习进度看板 →**](tools/learning-dashboard/README.md)
 
-可以下载后离线使用，记录任务进度、图文日志和参考来源，并按 Task 导出 Markdown 与截图。分享版从零进度开始，用户记录保存在各自浏览器中；源码不包含个人学习数据。工具代码采用 [MIT 许可证](tools/learning-dashboard/LICENSE)。
+下载后可以离线使用，支持图文日志、公式、笔记搜索和按章节导出。分享版从零进度开始，记录可以保存在浏览器中，也可以用 SQLite 保存在本机。工具代码采用 [MIT 许可证](tools/learning-dashboard/LICENSE)。
 
 ## 仓库结构
 

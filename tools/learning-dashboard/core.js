@@ -1,6 +1,7 @@
 (function (root) {
   'use strict';
   const data = typeof module === 'object' && module.exports ? require('./data.js') : root.CourseData;
+  const MAX_SCREENSHOT_DATA_LENGTH = 4_000_000;
   const clone = value => JSON.parse(JSON.stringify(value));
   const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   const isTime = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}T/.test(value) && Number.isFinite(Date.parse(value));
@@ -16,7 +17,7 @@
   function initialState() {
     return { schemaVersion: 1, courseId: data.courseId, revision: 0, updatedAt: null, tasks: Object.fromEntries(data.tasks.map(task => [task.id, { completed: [], startedAt: null, submittedAt: null, note: '', references: '', submissionUrl: '', deadline: task.deadline }])), logs: [] };
   }
-  function validateState(value) {
+  function validateState(value, { allowLargeImages = false } = {}) {
     const fail = message => { throw new Error('备份格式不正确：' + message); };
     if (!isObject(value) || value.schemaVersion !== 1 || value.courseId !== data.courseId) fail('课程或版本不匹配');
     if (!Number.isSafeInteger(value.revision) || value.revision < 0 || !optionalTime(value.updatedAt)) fail('保存版本无效');
@@ -40,20 +41,27 @@
     state.logs = value.logs.map(log => {
       if (!isObject(log) || typeof log.id !== 'string' || !/^[a-zA-Z0-9_-]{1,100}$/.test(log.id) || ids.has(log.id)) fail('日志编号无效');
       if (!validDay(log.date) || !isTime(log.createdAt) || !isTime(log.updatedAt)) fail('日志日期无效');
-      if (log.taskId !== '' && !data.tasks.some(task => task.id === log.taskId)) fail('日志任务无效');
+      const task = data.tasks.find(task => task.id === log.taskId);
+      if (log.taskId !== '' && !task) fail('日志任务无效');
+      if (log.chapterCode !== undefined && log.chapterCode !== '' && !task?.chapters.includes(log.chapterCode)) fail('日志章节不属于所关联的任务');
       if (!Number.isInteger(log.minutes) || log.minutes < 0 || log.minutes > 1440) fail('学习分钟数无效');
       if (typeof log.content !== 'string' || !log.content.trim() || log.content.length > 10000) fail('日志内容无效');
       if (log.title !== undefined && (typeof log.title !== 'string' || log.title.length > 120 || /[\r\n]/.test(log.title))) fail('记录标题应为不超过 120 字的单行文字');
       if (log.images !== undefined) {
         if (!Array.isArray(log.images) || log.images.length > 6) fail('每条日志最多 6 张截图');
+        const attachmentIds = new Set();
         for (const image of log.images) {
           if (!isObject(image) || typeof image.name !== 'string' || image.name.length > 200 || typeof image.data !== 'string' || image.data.length > 320000 || !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(image.data)) fail('截图格式无效');
           imageSize += image.data.length;
+          if (image.id !== undefined) {
+            if (typeof image.id !== 'string' || !/^img-[a-zA-Z0-9-]{1,80}$/.test(image.id) || attachmentIds.has(image.id)) fail('截图编号无效');
+            attachmentIds.add(image.id);
+          }
         }
-        if (imageSize > 2000000) fail('截图总容量超过本地看板限额，请先导出归档并整理旧截图');
+        if (!allowLargeImages && imageSize > MAX_SCREENSHOT_DATA_LENGTH) fail('截图总容量超过本地看板限额，请先导出归档并整理旧截图');
       }
       ids.add(log.id);
-      return { id: log.id, date: log.date, taskId: log.taskId, minutes: log.minutes, content: log.content, createdAt: log.createdAt, updatedAt: log.updatedAt, ...(log.title !== undefined ? { title: log.title } : {}), ...(log.images !== undefined ? { images: log.images.map(image => ({ name: image.name, data: image.data })) } : {}) };
+      return { id: log.id, date: log.date, taskId: log.taskId, minutes: log.minutes, content: log.content, createdAt: log.createdAt, updatedAt: log.updatedAt, ...(log.chapterCode ? { chapterCode: log.chapterCode } : {}), ...(log.title !== undefined ? { title: log.title } : {}), ...(log.images !== undefined ? { images: log.images.map(image => ({ name: image.name, data: image.data, ...(image.id ? { id: image.id } : {}) })) } : {}) };
     });
     return state;
   }
@@ -90,7 +98,7 @@
     if (!task || !record) throw new Error('未知任务');
     record.submittedAt = submitted ? now : null;
   }
-  const api = { clone, initialState, validateState, beijingDay, validDay, validDeadline, taskStatus, stats, countdown, updateChapter, setSubmitted };
+  const api = { clone, initialState, validateState, beijingDay, validDay, validDeadline, taskStatus, stats, countdown, updateChapter, setSubmitted, MAX_SCREENSHOT_DATA_LENGTH };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.CourseCore = api;
 })(globalThis);

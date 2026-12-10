@@ -1,4 +1,4 @@
-/* Example course navigation and cohort schedule. Customize for your own course; no learner progress is bundled. */
+/* 示例课表与课程导航。 */
 (function (root) {
   'use strict';
   const base = 'https://datawhalechina.github.io/easy-data-x-ai/';
@@ -28,15 +28,15 @@
     I8: { title: '案例场景和测评构建', track: '产业', url: page('industry', 'I8 课程稿：案例场景和测评构建') }
   };
   const tasks = [
-    { id: 'task1', number: 1, title: '环境准备与课前导读', days: 2, deadline: '2026-11-18T03:00:00+08:00', chapters: ['ENV', 'F0', 'F1', 'F2'], description: '完成环境准备与课前导读，用自己的话记录本次收获。', note: '本示例将环境准备与基础导读拆成 ENV、F0、F1、F2 四个辅助学习项。实际学习和打卡要求以所参加课程的通知为准。' },
-    { id: 'task2', number: 2, title: '认识场景，打通模型调用', days: 3, deadline: '2026-11-21T03:00:00+08:00', chapters: ['P1', 'D1', 'I1'], description: '从场景判断走到 API 与工具调用，理解 AI 应用的数据需求。' },
+    { id: 'task1', number: 1, title: '环境准备与课前导读', days: 2, deadline: '2026-11-18T03:00:00+08:00', chapters: ['ENV', 'F0', 'F1', 'F2'], description: '完成环境准备与课前导读，用自己的话记录本次收获。', note: 'ENV、F0、F1、F2 是看板的学习清单。打卡要求请以当期课程通知为准。' },
+    { id: 'task2', number: 2, title: 'Agent 场景识别、模型 API 与 AI 原生数据库', days: 3, deadline: '2026-11-21T03:00:00+08:00', chapters: ['P1', 'D1', 'I1'], description: '按官网学习 P1 场景识别、D1 大模型 API 基础和 I1 AI 原生数据库基础。' },
     { id: 'task3', number: 3, title: '理解 RAG 与向量检索', days: 3, deadline: '2026-11-24T03:00:00+08:00', chapters: ['P2', 'I2'], description: '理解检索增强生成的每一步，区分资料、证据与回答。' },
     { id: 'task4', number: 4, title: '搭建数据层，走近 SQL × AI', days: 3, deadline: '2026-11-27T03:00:00+08:00', chapters: ['D2', 'I3'], description: '通过数据写入、检索与函数调用，观察数据层怎样支撑 AI。' },
     { id: 'task5', number: 5, title: '设计记忆，连接文件数据', days: 3, deadline: '2026-11-30T03:00:00+08:00', chapters: ['P3', 'I4'], description: '思考该记住什么，再了解 Agent 如何访问文件数据。' },
     { id: 'task6', number: 6, title: '动手构建 Agentic RAG', days: 3, deadline: '2026-12-03T03:00:00+08:00', chapters: ['D3', 'I5'], description: '串起提问、检索与回答，观察模型驱动数据的更新过程。' },
     { id: 'task7', number: 7, title: '整理 Skill，组织上下文', days: 3, deadline: '2026-12-06T03:00:00+08:00', chapters: ['P4', 'I6'], description: '把操作经验变成可复用知识，让模型在合适的时候看到它。' },
     { id: 'task8', number: 8, title: '实现记忆与上下文管理', days: 3, deadline: '2026-12-09T03:00:00+08:00', chapters: ['D4', 'I7'], description: '练习记忆的保存、取回与遗忘，理解上下文如何组织。' },
-    { id: 'task9', number: 9, title: '回顾、评估与课程总结', days: 3, deadline: '2026-12-12T03:00:00+08:00', chapters: ['P5', 'D5', 'I8'], description: '用案例和评测检查学习成果，整理下一步想探索的问题。' }
+    { id: 'task9', number: 9, title: '回顾、评估与课程总结', days: 3, deadline: '2026-12-12T03:00:00+08:00', chapters: ['P5', 'D5', 'I8'], description: '用案例和评测检查学习成果，整理下一步想探索的问题。', mismatch: true, note: '课表 P5 原文：“Agent 场景识别”。官网 P5 为“综合案例与度量”。本看板按 P5 编号链接，并保留原课表差异。' }
   ];
   const data = { courseId: 'easy-data-x-ai-2026-11', start: '2026-11-16T00:00:00+08:00', declaredDays: 29, timezone: 'Asia/Shanghai', chapters, tasks };
   if (typeof module === 'object' && module.exports) module.exports = data;
